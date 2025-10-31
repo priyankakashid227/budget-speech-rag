@@ -68,5 +68,9 @@ This project helped me understand:
 ---
 
 ## 🧩 Architecture
+PDF Document → Text Extraction → Chunking → Embeddings → Vector Store (ChromaDB)
+↓
+Query Input → Context Retrieval → Groq LLM → Final Generated Answer
+
 
 
